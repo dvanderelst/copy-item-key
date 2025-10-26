@@ -1,0 +1,7 @@
+.scaffold/
+node_modules/
+package-lock.json
+tsconfig.tsbuildinfo
+*.log
+.DS_Store
+
